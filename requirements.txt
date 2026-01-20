@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+pypdf
+python-dotenv
+gradio
+sentence-transformers
+torch
+requests
